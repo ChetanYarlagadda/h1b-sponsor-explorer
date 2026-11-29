@@ -1,5 +1,7 @@
 # H-1B Sponsor Explorer
 
+**[▶ Live demo: h1b-explorer.pages.dev](https://h1b-explorer.pages.dev/)** &nbsp;·&nbsp; Python · pandas · PyArrow · vanilla JS · Cloudflare Pages
+
 An offline, single-file dashboard over **799,016 H-1B labor condition applications** published by the
 U.S. Department of Labor — searchable by employer, occupation, wage, worksite and fiscal quarter.
 
