@@ -1,4 +1,25 @@
-# H-1B Sponsor Explorer
+<!-- header:start -->
+<div align="center">
+
+<img src=".github/assets/banner.png" alt="799K H-1B filings, searchable offline A dashboard over U.S. Department of Labor H-1B filings that runs entirely in the browser." width="100%">
+
+<br>
+
+![data: US DOL LCA](https://img.shields.io/badge/data-US_DOL_LCA-1b1b1f?style=flat-square)
+![pipeline: pandas + PyArrow](https://img.shields.io/badge/pipeline-pandas_%2B_PyArrow-1b1b1f?style=flat-square)
+![UI: vanilla JS](https://img.shields.io/badge/UI-vanilla_JS-1b1b1f?style=flat-square)
+![host: Cloudflare Pages](https://img.shields.io/badge/host-Cloudflare_Pages-1b1b1f?style=flat-square)
+
+**[What it does](#what-it-does)** · **[What sets it apart](#things-it-does-that-the-commercial-h-1b-sites-dont)** · **[Data](#data)** · **[Rebuild from source](#rebuild-from-source)**
+
+</div>
+<!-- header:end -->
+
+## What this is
+
+This is a searchable website built from the U.S. government's public records of H-1B work visa filings. You can look up which employers sponsor, what they pay, for which jobs and in which states, then share or export any view.
+
+There is **no server or database**: the full dataset is compressed into the page and every query runs in the visitor's browser. It also separates **new hiring from renewals**, merges misspelled employer names, and flags known gaps in the data.
 
 **[▶ Live demo: h1b-explorer.pages.dev](https://h1b-explorer.pages.dev/)** &nbsp;·&nbsp; Python · pandas · PyArrow · vanilla JS · Cloudflare Pages
 
@@ -125,3 +146,9 @@ It loads in ~1.4 s and uses ~210 MB of browser memory on desktop; on a mid-range
 and a ~2.4 s full re-render. Once loaded it works with the network off.
 
 Data is public federal information; the analysis and interpretation here are mine.
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://chetansaiyarlagadda.com">Chetan Sai Yarlagadda</a> · <a href="https://github.com/ChetanYarlagadda">more projects</a></sub>
+</div>
